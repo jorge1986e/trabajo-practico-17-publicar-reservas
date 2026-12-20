@@ -1,5 +1,13 @@
 # Trabajo práctico 17 - Reservas de salas publicadas
 
+## Versión publicada
+
+| Dato | Valor |
+| --- | --- |
+| URL HTTPS | https://trabajo-practico-17-publicar-reserv-three.vercel.app/ |
+| Fecha del despliegue | 2026-12-20 |
+
+
 Aplicación Express + MongoDB (Atlas) para reservar salas, con cuentas, sesiones,
 protección CSRF y API JSON.
 
