@@ -1,0 +1,2 @@
+<%# Token CSRF de la sesión: va en CADA formulario POST. El servidor lo valida y lo quita antes de validar el recurso. %>
+<input type="hidden" name="_csrf" value="<%= csrf() %>">
